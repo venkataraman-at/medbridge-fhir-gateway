@@ -83,7 +83,7 @@ Querying `GET /api/fda/device/10809160086322` resolves a clinical UDI to its FDA
 
 ### 1. Clone & Configure Environment
 ```bash
-git clone https://github.com
+git clone https://github.com/venkataraman-at/medbridge-fhir-gateway.git
 cd medbridge-fhir-gateway
 cp .env.example .env
 ```
@@ -96,8 +96,8 @@ python -m uvicorn app.main:app --reload
 ```
 
 * **Dashboard:** `http://127.0.0.1:8000`
-* **Swagger API Docs:** `http://127.0.0`
-* **Live FDA UDI Lookup:** `http://127.0.0`
+* **Swagger API Docs:** `http://127.0.0:8000/docs`
+* **Live FDA UDI Lookup:** `http://127.0.0:8000/api/fda/device/10809160086322`
 
 ---
 

@@ -96,8 +96,8 @@ python -m uvicorn app.main:app --reload
 ```
 
 * **Dashboard:** `http://127.0.0.1:8000`
-* **Swagger API Docs:** `http://127.0.0:8000/docs`
-* **Live FDA UDI Lookup:** `http://127.0.0:8000/api/fda/device/10809160086322`
+* **Swagger API Docs:** `http://127.0.0.1:8000/docs`
+* **Live FDA UDI Lookup:** `http://127.0.0.1:8000/api/fda/device/10809160086322`
 
 ---
 
